@@ -1,0 +1,418 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Orbitron', sans-serif;
+    background: linear-gradient(180deg,
+            #09001a,
+            #160030,
+            #220046,
+            #000814);
+    color: white;
+    min-height: 100vh;
+}
+
+/* MENU */
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(10px);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav h1 {
+    color: #ff00ff;
+    text-shadow:
+        0 0 10px #ff00ff,
+        0 0 20px #ff00ff,
+        0 0 40px #ff00ff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #00ffff;
+}
+
+/* HERO */
+
+.hero {
+    position: relative;
+    overflow: hidden;
+}
+
+.hero img {
+    width: 100%;
+    height: 550px;
+    object-fit: cover;
+    filter: brightness(45%);
+}
+
+.hero-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.hero-text h2 {
+    font-size: 3rem;
+    margin-bottom: 15px;
+
+    text-shadow:
+        0 0 10px #00ffff,
+        0 0 20px #00ffff,
+        0 0 40px #00ffff;
+}
+
+.hero-text p {
+    margin-bottom: 20px;
+}
+
+/* BOTÃO */
+
+.btn {
+    display: inline-block;
+    padding: 15px 30px;
+    background: #ff00ff;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    animation: pulsar 2s infinite;
+}
+
+.btn:hover {
+    transform: scale(1.08);
+}
+
+/* SEÇÕES */
+
+section {
+    padding: 70px 10%;
+}
+
+.intro {
+    text-align: center;
+}
+
+.intro h2 {
+    margin-bottom: 20px;
+    color: #00ffff;
+}
+
+.titulo {
+    text-align: center;
+}
+
+.titulo h2 {
+    font-size: 2.5rem;
+    color: #ff00ff;
+}
+
+/* MICHAEL */
+
+.michael {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.michael img {
+    width: 320px;
+    border-radius: 20px;
+    box-shadow:
+        0 0 20px #ff00ff,
+        0 0 40px #ff00ff;
+}
+
+/* CARDS */
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 40px;
+}
+
+.card {
+    width: 280px;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 15px;
+    overflow: hidden;
+
+    box-shadow:
+        0 0 10px #00ffff;
+
+    transition: .4s;
+
+    animation: aparecer 1s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow:
+        0 0 15px #ff00ff,
+        0 0 30px #ff00ff;
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card h3 {
+    padding: 15px;
+    text-align: center;
+}
+
+/* PLANOS */
+
+.planos {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    padding: 40px;
+}
+
+.plano {
+    width: 300px;
+    padding: 25px;
+    border-radius: 15px;
+    background: rgba(255, 255, 255, 0.08);
+    transition: .4s;
+}
+
+.plano:hover {
+    transform: scale(1.05);
+}
+
+/* Plano Billie jean */
+
+.billie {
+    border: 3px solid #fff;
+    box-shadow:
+        0 0 15px #fff,
+        0 0 30px #fff;
+}
+
+.billie h2 {
+    color: #fff;
+}
+
+/* Plano Thriller */
+
+.thriller {
+    border: 3px solid #ff2b2b;
+    box-shadow:
+        0 0 15px #ff2b2b,
+        0 0 30px #ff2b2b;
+}
+
+.thriller h2 {
+    color: #ff2b2b;
+}
+
+/* Plano Beat It */
+
+.beatit {
+    border: 3px solid gold;
+    box-shadow:
+        0 0 15px gold,
+        0 0 30px gold;
+}
+
+.beatit h2 {
+    color: gold;
+}
+
+.plano h3 {
+    margin: 15px 0;
+}
+
+.plano ul {
+    margin-top: 15px;
+    list-style: none;
+}
+
+.plano li {
+    margin: 10px 0;
+}
+
+/* DÓLAR */
+
+.dolar {
+    text-align: center;
+}
+
+.dolar p {
+    margin: 15px 0;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background: black;
+}
+
+/* ANIMAÇÕES */
+
+@keyframes pulsar {
+
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.08);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+
+}
+
+@keyframes aparecer {
+
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+/* RESPONSIVO */
+
+@media(max-width:768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .hero-text h2 {
+        font-size: 2rem;
+    }
+
+}
+
+/* =========================
+   RESPONSIVIDADE CELULAR
+========================= */
+
+* {
+    box-sizing: border-box;
+}
+
+
+body {
+    overflow-x: hidden;
+}
+
+
+/* NAV */
+
+@media (max-width: 700px) {
+
+    nav {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+        padding: 20px;
+    }
+
+    nav h1 {
+        font-size: 24px;
+    }
+
+    nav div {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 18px;
+    }
+
+
+    /* TÍTULOS */
+
+    .titulo h2 {
+        font-size: 28px;
+        text-align: center;
+    }
+
+
+    /* CARDS */
+
+    .cards {
+        padding: 20px;
+        gap: 20px;
+    }
+
+
+    .card {
+        width: 100%;
+        max-width: 340px;
+    }
+
+
+    .card img {
+        height: 220px;
+    }
+
+
+    /* PLANOS */
+
+    .planos {
+        padding: 20px;
+    }
+
+
+    .plano {
+        width: 100%;
+        max-width: 340px;
+    }
+
+}
+
+
+/* TABLET */
+
+@media (min-width: 701px) and (max-width: 1000px) {
+
+    .card {
+        width: 45%;
+    }
+
+}
